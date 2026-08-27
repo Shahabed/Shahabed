@@ -18,6 +18,7 @@ I turn messy real-world data into decisions: optimal inventory under uncertainty
 
 ### Background that makes the difference
 PhD in quantum light-matter interaction (numerical open quantum systems). Two years building drug-discovery pipelines at a pharma spin-off. Strong in Bayesian methods, survival analysis, and high-dimensional statistics.
+
 **Recent work**
 - 🧪 [Drug safety signal detection](link) — mining FDA adverse event reports to flag risky drug-reaction pairs
 - 📊 [Statistical inference toolkit](link) — bootstrap, shrinkage, survival analysis used in real regulatory & cross-selling projects
