@@ -19,10 +19,11 @@ I turn messy real-world data into decisions: optimal inventory under uncertainty
 ### Background that makes the difference
 PhD in quantum light-matter interaction (numerical open quantum systems). Two years building drug-discovery pipelines at a pharma spin-off. Strong in Bayesian methods, survival analysis, and high-dimensional statistics.
 
-**Recent work**
-- 🧪 [Drug safety signal detection](https://github.com/Shahabed/Drug-Discovery-ML) — mining FDA adverse event reports to flag risky drug-reaction pairs
-- 📊 [Statistical inference toolkit](link) — bootstrap, shrinkage, survival analysis used in real regulatory & cross-selling projects
-- 🌱 [Applied ML projects](link) — soil property prediction, sentiment analysis
+**Selected projects**
+- 📦 [Inventory optimisation (Newsvendor)](https://github.com/Shahabed/inventory-optimization-newsvendor): daily order quantities under uncertain and censored demand
+- 🧪 [Drug safety signal detection](https://github.com/Shahabed/Drug-Discovery-ML): mining FDA adverse event reports to flag risky drug-reaction pairs
+- 🔬 [Microscopy image analysis](https://github.com/Shahabed/bioimage-gfp-nucleus-cytoplasm-analysis): cell segmentation and dose-response analysis
+- 📊 [Statistical inference toolkit](https://github.com/Shahabed/Statistical-Inference): bootstrap, shrinkage and survival analysis
 ### Currently focused on
 - Production inventory optimization (Newsvendor + censored demand)
 - Causal modeling for business interventions
@@ -31,6 +32,6 @@ PhD in quantum light-matter interaction (numerical open quantum systems). Two ye
 Stack: Python · NumPy · SciPy · pandas · scikit-learn · statsmodels · PyMC · skimage · QuTiP · ...
 
 ---
-- I’m looking to collaborate on data science projects
-- based in Germany 🚋
+- I’m looking to collaborate on data science projects.
+- Based in Germany 🚋
 - 📫 [c.shahab@yahoo.com](mailto:c.shahab@yahoo.com) · [LinkedIn](https://www.linkedin.com/in/shahab-chatraee/)
