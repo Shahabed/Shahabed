@@ -20,7 +20,7 @@ I turn messy real-world data into decisions: optimal inventory under uncertainty
 PhD in quantum light-matter interaction (numerical open quantum systems). Two years building drug-discovery pipelines at a pharma spin-off. Strong in Bayesian methods, survival analysis, and high-dimensional statistics.
 
 **Recent work**
-- 🧪 [Drug safety signal detection]([link(https://github.com/Shahabed/Drug-Discovery-ML)]) — mining FDA adverse event reports to flag risky drug-reaction pairs
+- 🧪 [Drug safety signal detection]([https://github.com/Shahabed/Drug-Discovery-ML]) — mining FDA adverse event reports to flag risky drug-reaction pairs
 - 📊 [Statistical inference toolkit](link) — bootstrap, shrinkage, survival analysis used in real regulatory & cross-selling projects
 - 🌱 [Applied ML projects](link) — soil property prediction, sentiment analysis
 ### Currently focused on
